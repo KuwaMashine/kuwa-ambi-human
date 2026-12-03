@@ -1,0 +1,18 @@
+{
+  "release": "2026-12-03",
+  "devices": [
+    {
+      "old": "EMUK Ambi-Human 0.1.amxd",
+      "name": "Kuwa Ambi-Human 0.1.amxd",
+      "title": "Ambi-Human",
+      "slug": "ambi-human",
+      "group": "sound-lab",
+      "published_before_sha256": "46c342047f57b5b3fcecd3e8bb08ca480ad2cff5d5da6ff3d203060924ace3fd",
+      "sha256": "dbec46fe5999cb132a95a11e1147040f784cffa602d1af9fadcc850522e56395",
+      "bytes": 217967,
+      "repository": "kuwa-ambi-human",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    }
+  ]
+}
